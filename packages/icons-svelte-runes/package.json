@@ -1,6 +1,6 @@
 {
   "name": "@tabler/icons-svelte-runes",
-  "version": "3.53.0",
+  "version": "3.54.0",
   "license": "MIT",
   "author": "codecalm",
   "description": "A set of free MIT-licensed high-quality SVG icons for Svelte 5+ using runes",
@@ -73,7 +73,7 @@
     "@tabler/icons": "workspace:"
   },
   "devDependencies": {
-    "@sveltejs/package": "^3.0.2",
+    "@sveltejs/package": "^3.0.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "@testing-library/svelte": "^5.4.2",
     "@types/node": "catalog:",
